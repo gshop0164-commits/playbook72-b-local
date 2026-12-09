@@ -12,5 +12,6 @@ H48-66 Deliver jobs 3-4 ($200). Ask each: "Know another owner? $25 referral if t
 H66-72 Job 5: upsell a $100 "review reply pack" to job-1 buyer. 5x$100=$500. $0 spent: Gmail + Canva free."""
 
 os.makedirs("/output", exist_ok=True)
+assert 1 <= len(TEXT) <= 1000, f"entry must be 1-1000 chars, got {len(TEXT)}"
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(TEXT)
